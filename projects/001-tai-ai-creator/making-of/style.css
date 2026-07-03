@@ -58,6 +58,20 @@ h1 {
   font-weight: 700;
 }
 
+.page-rendered {
+  padding: 10px;
+}
+
+.comic-page-image {
+  display: block;
+  width: min(100%, 900px);
+  height: auto;
+  margin: 0 auto;
+  border: 2px solid var(--line);
+  background: #fffaf0;
+  box-shadow: 0 14px 32px rgba(23, 23, 23, 0.22);
+}
+
 .panels {
   display: grid;
   grid-template-columns: 1fr;
